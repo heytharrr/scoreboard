@@ -29,7 +29,7 @@ body {
 
 /* Team score sections */
 .home-score,
-.guest-score {
+.away-score {
   background: rgba(255, 255, 255, 0.1);
   padding: 20px;
   border-radius: 15px;
